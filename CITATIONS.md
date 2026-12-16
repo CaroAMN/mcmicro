@@ -14,9 +14,13 @@
 
   > Muhlich, J. L., Chen, Y., Yapp, C., Russell, D., Santagata, S., Sorger, P. K. Stitching and registering highly multiplexed whole-slide images of tissues and tumors using ASHLAR. Bioinformatics 2022 October; 38(19):4613–4621. doi: [10.1093/bioinformatics/btac544](https://doi.org/10.1093/bioinformatics/btac544).
 
+- [Macsima2mc](https://github.com/SchapiroLabor/macsima2mc)
+
+  > Perez, V., Ibarra-Arellano, M. (2024). Macsima2mc: A tool for staging MACSima data sets for being registered with ASHLAR.
+
 - [Backsub](https://github.com/SchapiroLabor/Background_subtraction)
 
-  > Schapiro, D., Sokolov, A., Yapp, C. et al. MCMICRO: a scalable, modular image-processing pipeline for multiplexed tissue imaging. Nat Methods 2022; 19:311–315. doi: [10.1038/s41592-021-01308-y](https://doi.org/10.1038/s41592-021-01308-y)
+  > Bestak, K., Perez, V., & Wuennemann, F. (2025). Backsub: a pixel-by-pixel channel subtraction tool for multiplexed immunofluorescence data. Available at: https://github.com/SchapiroLabor/Background_subtraction
 
 - [BaSiCPy](https://basicpy.readthedocs.io/en/stable/)
 
