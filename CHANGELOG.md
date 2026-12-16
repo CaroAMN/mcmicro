@@ -3,6 +3,20 @@
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## v2.X.X - [DATE]
+
+### `Added`
+
+- [#180](https://github.com/nf-core/mcmicro/pull/180) : macsima staging logic
+
+### `Fixed`
+
+- [#180](https://github.com/nf-core/mcmicro/pull/180) & [#165](https://github.com/nf-core/mcmicro/issues/165) : markersheet is generated now per sample (meta.id) instead of one global markersheet. This fixes issues with samples that have different acquisition metadata.
+
+### `Dependencies`
+
+### `Deprecated`
+
 ## v2.0.0 - [07/01/2026]
 
 Initial release of nf-core/mcmicro, created with the [nf-core](https://nf-co.re/) template.

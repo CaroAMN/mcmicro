@@ -12,7 +12,8 @@ nextflow_workflow {
             params {
                 outdir = "$outputDir"
                 input_macsima = "macsima"   // only checked for being set, the ROIs are passed as input[0]
-                segmentation = ""   // much faster on CPU than mccellpose, the tiles are only noise
+                //illumination = "macsima2mc"
+                segmentation = ""   // the tiles are only noise,
                 backsub = true
             }
             workflow {

@@ -74,7 +74,7 @@
                 },
                 "illumination": {
                     "type": "string",
-                    "enum": ["basicpy"],
+                    "enum": ["basicpy", "macsima2mc"],
                     "description": "input that defines type of illumination correction to be performed"
                 },
                 "tma_dearray": {

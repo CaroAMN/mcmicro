@@ -21,10 +21,7 @@
 
 ## Introduction
 
-> [!WARNING]
-> We are currently in the process of porting the original MCMICRO to nf-core. This pipeline is therefore in active development.
-
-**nf-core/mcmicro** is a nextflow pipeline for processing highly-multiplexed imaging data, as produced by technologies such as Cycif, MIBI, CODEX, SeqIF among others.
+**nf-core/mcmicro** is a nextflow pipeline for processing highly-multiplexed imaging data, as produced by technologies such as Cycif, MIBI, CODEX, SeqIF, MACSima among others.
 
 If you want to run the original MCMICRO pipeline outside of nf-core, please see <https://mcmicro.org/>.
 
