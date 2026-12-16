@@ -118,9 +118,7 @@
             ],
             [
                 "roi1_backsub.csv:md5,c1334ff29f50c815adc5b08fb859d0ef",
-                "roi1_backsub.ome.tif:md5,1cbb805413faad65aa464da95138041f",
                 "roi2_backsub.csv:md5,39ce889977974ad611035264c2417144",
-                "roi2_backsub.ome.tif:md5,08b50053c4cac173fd5fb6bc1e43a102",
                 "roi1_1.xml:md5,8bffd92ff07c69485757c211ccea4bcc",
                 "roi1_2.xml:md5,8bffd92ff07c69485757c211ccea4bcc",
                 "roi1_3.xml:md5,8bffd92ff07c69485757c211ccea4bcc",
@@ -165,7 +163,7 @@
                 "cycle-001-src-S-rack-01-well-C01-roi-001-exp-2-markers-DAPI__Laminin-filters-DAPI__FITC.ome.tiff:md5,82f21f41f9d83357b9f0dac49e25bfb7"
             ]
         ],
-        "timestamp": "2026-12-07T15:32:03.29085698",
+        "timestamp": "2026-12-09T14:20:27.24045777",
         "meta": {
             "nf-test": "0.9.5",
             "nextflow": "26.04.6"
