@@ -106,8 +106,6 @@
                 "roi2_1.xml:md5,8bffd92ff07c69485757c211ccea4bcc",
                 "roi2_2.xml:md5,8bffd92ff07c69485757c211ccea4bcc",
                 "multiqc_citations.txt:md5,4c806e63a283ec1b7e78cdae3a923d4f",
-                "multiqc_matrix_summary.txt:md5,b745aa76b40df33c3337139a0b61125d",
-                "matrix_summary_matrix_summary_mqc.tsv:md5,6ce87decdf5c25cf1c9f07bac5204447",
                 "multi_summary_errors.tsv:md5,102f64442d0563bf71c7141990aaeab8",
                 "multi_summary_mqc.tsv:md5,0ac0426392008767227414f70a20fe90",
                 "roi1_1_samplesheet_mqc.tsv:md5,3db7a32dc9e58ee4adf73b83fc3899d6",
@@ -134,7 +132,7 @@
                 "roi2.ome.tif:md5,ccdb6cb7896f98ec862872868c668aea"
             ]
         ],
-        "timestamp": "2026-12-16T13:26:49.617715806",
+        "timestamp": "2026-12-16T14:41:02.191196868",
         "meta": {
             "nf-test": "0.9.5",
             "nextflow": "26.04.6"

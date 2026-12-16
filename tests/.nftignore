@@ -6,7 +6,10 @@ multiqc/multiqc_data/multiqc_data.json
 multiqc/multiqc_data/multiqc_sources.txt
 multiqc/multiqc_data/multiqc_software_versions.txt
 multiqc/multiqc_data/llms-full.txt
+multiqc/multiqc_data/multiqc_matrix_summary.txt
 multiqc/multiqc_plots/{svg,pdf,png}/*.{svg,pdf,png}
 multiqc/multiqc_report.html
+multiqc/
 pipeline_info/*.{html,json,txt,yml}
 backsub/*{tif}
+prelude/matrix_summary_matrix_summary_mqc.tsv
