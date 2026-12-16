@@ -79,18 +79,16 @@
             [
                 "TEST1_1.xml:md5,b4e08d86595e773c42483343b06cd51d",
                 "multiqc_citations.txt:md5,4c806e63a283ec1b7e78cdae3a923d4f",
-                "multiqc_matrix_summary.txt:md5,cb9e0825e4f9d1e7cbe85c1b3bc5514d",
                 "TEST1_1_samplesheet_mqc.tsv:md5,a79b368aa49eeeae420247558e9bb8e8",
                 "TEST1_1_variables.tsv:md5,fbe0b1f38d26710dcd87ef29a2476a63",
                 "TEST1_1_xml_mqc.tsv:md5,7334c62c2154f7c32b948f23a3f87250",
                 "TEST1_markersheet_mqc.tsv:md5,8ec58cdcafe8c391ed69f646871b84b5",
-                "matrix_summary_matrix_summary_mqc.tsv:md5,f412b42716297a211974d46dd8efc997",
                 "multi_summary_errors.tsv:md5,102f64442d0563bf71c7141990aaeab8",
                 "multi_summary_mqc.tsv:md5,0ac0426392008767227414f70a20fe90",
                 "TEST1.ome.tif:md5,988bbb2c74d47dc22a9f3ac348f53ef5"
             ]
         ],
-        "timestamp": "2026-12-08T12:50:11.21152442",
+        "timestamp": "2026-12-16T15:07:47.473381038",
         "meta": {
             "nf-test": "0.9.5",
             "nextflow": "26.04.6"
